@@ -9,12 +9,19 @@
     screenshotDialog.id = 'screenshot-lightbox';
     screenshotDialog.className = 'screenshot-lightbox';
     screenshotDialog.setAttribute('aria-label', 'Expanded screenshot');
-    screenshotDialog.innerHTML = `
-      <form method="dialog">
-        <button type="submit" class="screenshot-lightbox__close" aria-label="Close expanded screenshot">&times;</button>
-      </form>
-      <img class="screenshot-lightbox__img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Expanded ClickCoach screenshot preview" />
-    `;
+    const closeForm = document.createElement('form');
+    closeForm.method = 'dialog';
+    const closeButton = document.createElement('button');
+    closeButton.type = 'submit';
+    closeButton.className = 'screenshot-lightbox__close';
+    closeButton.setAttribute('aria-label', 'Close expanded screenshot');
+    closeButton.textContent = '\u00d7';
+    closeForm.appendChild(closeButton);
+    const preview = document.createElement('img');
+    preview.className = 'screenshot-lightbox__img';
+    preview.src = 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==';
+    preview.alt = 'Expanded ClickCoach screenshot preview';
+    screenshotDialog.append(closeForm, preview);
     document.body.appendChild(screenshotDialog);
   }
 

@@ -73,9 +73,9 @@ const footer = `<footer class="footer">
   });
 })();
 </script>
-<script src="/js/screenshot-lightbox.js?v=resource-expand-1" defer></script>
-<script src="/js/exit-intent-popup.js?v=perf-audit-1" defer></script>
-<script src="/js/chatbase-embed.js?v=perf-audit-1" defer></script>`;
+<script src="/js/screenshot-lightbox.js" defer></script>
+<script src="/js/exit-intent-popup.js" defer></script>
+<script src="/js/chatbase-embed.js" defer></script>`;
 
 const baseHead = (page, schema) => `<!DOCTYPE html>
 <html lang="en">
@@ -109,8 +109,8 @@ ${JSON.stringify(schema, null, 2)}
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="/styles.css?v=demo-assets-2" />
 <link rel="icon" type="image/png" href="/images/logo-clickcoach-mark.png?v=2" />
-<script src="/js/marketing-loader.js?v=consent-20261007" defer data-rybbit="true"></script>
-<script src="/js/google-analytics.js?v=consent-20261007" defer></script>
+<script src="/js/marketing-loader.js" defer data-rybbit="true"></script>
+<script src="/js/google-analytics.js" defer></script>
 </head>`;
 
 const answers = [

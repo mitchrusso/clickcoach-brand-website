@@ -10,7 +10,7 @@ async function visit(dir) {
     if (!file.endsWith('.html')) continue;
     const original = await readFile(file, 'utf8');
     let html = original.replace(/<script\b[^>]*>(?:(?!<\/script>)[\s\S])*fbevents\.js(?:(?!<\/script>)[\s\S])*<\/script>/gi,
-      '<script src="/js/marketing-loader.js?v=consent-20261007" defer data-rybbit="true"></script>');
+      '<script src="/js/marketing-loader.js" defer data-rybbit="true"></script>');
     html = html.replace(/<noscript>\s*<img\b[^>]*facebook\.com\/tr[^>]*>\s*<\/noscript>/gi, '');
     html = html.replace(/\/js\/(google-analytics|marketing-loader)\.js(?:\?[^"']*)?/g, '/js/$1.js?v=consent-20261007');
     if (html.includes('</footer>') && !html.includes('data-privacy-links')) {

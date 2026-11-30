@@ -7,7 +7,16 @@ function run({ consent = null, hostname = 'clickcoach.io', blocked = false } = {
   const scripts = [], elements = [], storage = new Map();
   if (consent) storage.set('clickcoach-analytics-consent-v1', consent);
   function element(tag) {
-    const el = { tag, listeners: {}, setAttribute() {}, addEventListener(k, fn) { this.listeners[k] = fn; }, show() { this.open = true; }, close() { this.open = false; } };
+    const el = {
+      tag,
+      listeners: {},
+      setAttribute() {},
+      addEventListener(k, fn) { this.listeners[k] = fn; },
+      appendChild() {},
+      append() {},
+      show() { this.open = true; },
+      close() { this.open = false; },
+    };
     el.style = {};
     el.buttons = [{ ...el, listeners: {} }, { ...el, listeners: {} }, { ...el, listeners: {} }];
     el.querySelectorAll = () => el.buttons;

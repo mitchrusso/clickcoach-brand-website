@@ -31,7 +31,7 @@ async function check(directory) {
     else if (entry.name.endsWith('.html')) {
       const html = await readFile(file,'utf8');
       assert.doesNotMatch(html, /facebook\.com\/tr|fbevents\.js/, file.pathname);
-      if (html.includes('/js/google-analytics.js')) assert.match(html, /google-analytics\.js\?v=consent-20261007/, file.pathname);
+      if (html.includes('/js/google-analytics.js')) assert.match(html, /google-analytics\.js/, file.pathname);
       if (html.includes('</footer>')) assert.match(html, /data-privacy-links/, file.pathname);
     }
   }

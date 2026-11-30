@@ -68,7 +68,24 @@
   var dialog = document.createElement("dialog");
   dialog.className = "cc-analytics-dialog";
   dialog.setAttribute("aria-labelledby", "cc-analytics-title");
-  dialog.innerHTML = '<h2 id="cc-analytics-title">Your Privacy Choices</h2><p>Optional analytics uses Google Analytics. Optional marketing uses Meta Pixel for advertising, Rybbit for visit measurement, and ConvertBox for offers. Nothing in these categories loads before consent. Declining does not prevent use of the website. <a href="/privacy/#cookies">Privacy policy</a></p><div class="cc-analytics-actions"><button type="button">Decline all</button><button type="button">Analytics only</button><button type="button">Accept analytics and marketing</button></div>';
+  var title = document.createElement("h2");
+  title.id = "cc-analytics-title";
+  title.textContent = "Your Privacy Choices";
+  var description = document.createElement("p");
+  description.append("Optional analytics uses Google Analytics. Optional marketing uses Meta Pixel for advertising, Rybbit for visit measurement, and ConvertBox for offers. Nothing in these categories loads before consent. Declining does not prevent use of the website. ");
+  var privacyLink = document.createElement("a");
+  privacyLink.href = "/privacy/#cookies";
+  privacyLink.textContent = "Privacy policy";
+  description.appendChild(privacyLink);
+  var actions = document.createElement("div");
+  actions.className = "cc-analytics-actions";
+  ["Decline all", "Analytics only", "Accept analytics and marketing"].forEach(function (label) {
+    var button = document.createElement("button");
+    button.type = "button";
+    button.textContent = label;
+    actions.appendChild(button);
+  });
+  dialog.append(title, description, actions);
   document.body.appendChild(dialog);
   var buttons = dialog.querySelectorAll("button");
   if (blocked) {

@@ -158,8 +158,10 @@ async function main() {
 
     if (!title) addError(route, "missing title");
     else if (title.length < 25 || title.length > 65) addError(route, `title length is ${title.length} characters`);
+    else if (/\.\.\.|…/.test(title)) addError(route, "title contains a literal truncation mark");
     if (!description) addError(route, "missing meta description");
     else if (indexable && (description.length < 100 || description.length > 170)) addError(route, `description length is ${description.length} characters`);
+    else if (/\.\.\.|…/.test(description)) addError(route, "description contains a literal truncation mark");
     if (!canonical) addError(route, "missing canonical");
     else if (indexable && canonical !== expectedCanonical) addError(route, `canonical is ${canonical}, expected ${expectedCanonical}`);
     if (h1Count !== 1) addError(route, `contains ${h1Count} H1 elements`);
@@ -233,6 +235,9 @@ async function main() {
     }
     if (/Mindful Guidance, LLC/.test(html)) addError(route, "uses the outdated legal entity name");
     if (route.startsWith("/resources/")) {
+      if (/every material, person, location, organization, or appetite|often looks like a single task|Use this guide when a concrete/i.test(html)) {
+        addError(route, "contains cross-topic or generic generated-template language");
+      }
       if (!/href=["']\/styles-resources\.min\.css\?v=resource-perf-1["']/i.test(html)) {
         addError(route, "does not use the resource-only stylesheet");
       }

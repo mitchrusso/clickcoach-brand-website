@@ -7,6 +7,19 @@ const LIMITS = {
   message: 4000,
   subject: 140,
 };
+const ALLOWED_ORIGINS = new Set([
+  "https://clickcoach.io",
+  "https://www.clickcoach.io",
+]);
+
+function isAllowedOrigin(req) {
+  const origin = req.headers.origin;
+  if (!origin) return true;
+  if (ALLOWED_ORIGINS.has(origin)) return true;
+  const host = req.headers["x-forwarded-host"] || req.headers.host;
+  const protocol = req.headers["x-forwarded-proto"] || "https";
+  return Boolean(host && origin === `${protocol}://${host}`);
+}
 
 function redirect(res, location) {
   res.statusCode = 303;
@@ -64,6 +77,19 @@ module.exports = async function handler(req, res) {
     res.setHeader("Allow", "POST");
     res.statusCode = 405;
     res.end("Method not allowed");
+    return;
+  }
+
+  if (!isAllowedOrigin(req)) {
+    res.statusCode = 403;
+    res.end("Request origin is not allowed");
+    return;
+  }
+
+  const contentType = String(req.headers["content-type"] || "").toLowerCase();
+  if (!contentType.startsWith("application/x-www-form-urlencoded")) {
+    res.statusCode = 415;
+    res.end("Unsupported media type");
     return;
   }
 

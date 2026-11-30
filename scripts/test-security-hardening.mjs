@@ -31,11 +31,21 @@ async function walk(directory) {
 
 const vercel = JSON.parse(await readFile(path.join(root, "vercel.json"), "utf8"));
 const globalHeaders = vercel.headers.find((rule) => rule.source === "/(.*)")?.headers || [];
-assert.equal(
-  globalHeaders.find((header) => header.key === "Access-Control-Allow-Origin")?.value,
-  "https://clickcoach.io",
-  "The global CORS policy must be restricted to the canonical site origin",
-);
+assert.equal(globalHeaders.some((header) => header.key === "Access-Control-Allow-Origin"), false, "Static pages should not advertise a global CORS policy");
+const csp = globalHeaders.find((header) => header.key === "Content-Security-Policy")?.value || "";
+assert.match(csp, /default-src 'self'/, "The enforced CSP must define a same-origin default");
+assert.match(csp, /script-src-attr 'none'/, "The CSP must block inline script attributes");
+assert.match(csp, /frame-src https:\/\/clickcoach\.groovesell\.com/, "The CSP must constrain checkout frames to approved providers");
+assert.match(csp, /https:\/\/v1\.gdapis\.com/, "The CSP must retain the GrooveSell checkout API origin");
+assert.match(csp, /https:\/\/cdnjs\.cloudflare\.com/, "The CSP must retain the exact checkout stylesheet origin");
+assert.doesNotMatch(csp, /'unsafe-eval'/, "The production CSP must not allow unsafe-eval");
+assert.doesNotMatch(csp, /frame-src https:;/, "The CSP must not allow every HTTPS frame origin");
+assert.equal(globalHeaders.some((header) => header.key === "Content-Security-Policy-Report-Only"), false, "The complete policy should be enforced, not report-only");
+
+const contactApi = await readFile(path.join(root, "api/contact.js"), "utf8");
+assert.match(contactApi, /isAllowedOrigin\(req\)/, "The contact API must validate request origin");
+assert.match(contactApi, /application\/x-www-form-urlencoded/, "The contact API must require the expected form content type");
+assert.doesNotMatch(contactApi, /Access-Control-Allow-Origin[^\n]*\*/i, "The contact API must not enable wildcard CORS");
 
 const scriptHeaders = vercel.headers.find((rule) => rule.source === "/js/:path*")?.headers || [];
 const scriptCache = scriptHeaders.find((header) => header.key === "Cache-Control")?.value || "";

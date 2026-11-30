@@ -40,6 +40,7 @@ await check(root);
 const config = JSON.parse(await readFile(new URL('vercel.json', root),'utf8'));
 const headers = Object.fromEntries(config.headers[0].headers.map(h => [h.key,h.value]));
 assert.match(headers['Content-Security-Policy'], /object-src 'none'/);
-assert.ok(headers['Content-Security-Policy-Report-Only']);
+assert.match(headers['Content-Security-Policy'], /script-src-attr 'none'/);
+assert.equal(headers['Content-Security-Policy-Report-Only'], undefined);
 assert.equal(headers['Cross-Origin-Opener-Policy'], 'same-origin-allow-popups');
 console.log('Marketing consent, GPC/DNT, isolation, deduplication, static entry points, and headers passed.');

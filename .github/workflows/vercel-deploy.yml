@@ -6,17 +6,20 @@ on:
       - main
   workflow_dispatch:
 
-permissions:
-  contents: write
+permissions: {}
 
 jobs:
   deploy:
     name: Trigger Vercel deployment
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
 
     steps:
       - name: Checkout
         uses: actions/checkout@v5
+        with:
+          persist-credentials: true
 
       - name: Set up Node
         uses: actions/setup-node@v5

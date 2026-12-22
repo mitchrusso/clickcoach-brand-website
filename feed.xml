@@ -5,8 +5,16 @@
     <link>https://clickcoach.io/resources/</link>
     <description>Practical guides for professional coaches on client progress, accountability, practice management, and coaching software.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 18 Nov 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://clickcoach.io/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Choosing Coaching Software Without Lock-In: A Data Portability Checklist</title>
+      <link>https://clickcoach.io/resources/choose-coaching-software-without-lock-in/</link>
+      <guid isPermaLink="true">https://clickcoach.io/resources/choose-coaching-software-without-lock-in/</guid>
+      <description>Test export, data completeness, permissions, and offboarding before you move client work in. A 30-minute trial audit to avoid coaching software lock-in.</description>
+      <dc:creator>Mitch Russo</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Coaching Boundary Check: Set the Response Channel Before the Week Begins</title>
       <link>https://clickcoach.io/resources/coaching-boundary-check-set-the-response-channel-before-the-week-begins/</link>
@@ -198,14 +206,6 @@
       <description>Compare wellness coaching software by client progress, privacy, and admin time. Check BAA terms, reporting, integrations, and migration before you buy.</description>
       <dc:creator>Mitch Russo</dc:creator>
       <pubDate>Tue, 13 Oct 2026 12:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Best AI Coaching Tools: 4 Models, One Fit for Your Practice</title>
-      <link>https://clickcoach.io/resources/best-ai-coaching-tools/</link>
-      <guid isPermaLink="true">https://clickcoach.io/resources/best-ai-coaching-tools/</guid>
-      <description>Compare four AI coaching models and choose the right fit for your practice. ClickCoach helps draft homework, automate follow up, and track client progress.</description>
-      <dc:creator>Mitch Russo</dc:creator>
-      <pubDate>Mon, 12 Oct 2026 12:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>

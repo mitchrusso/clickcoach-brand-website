@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="t d"><title id="t">Portability before you commit</title><desc id="d">Checklist diagram for evaluating coaching software portability: export format, data completeness, permissions, and offboarding, beside an exit-door icon.</desc><rect width="1200" height="760" fill="#eef1f8"/><g font-family="Arial, sans-serif">
+<text x="70" y="110" font-size="44" fill="#16233f" font-weight="bold">Choose software you can leave</text>
+<rect x="80" y="180" width="640" height="470" rx="20" fill="#ffffff" stroke="#8fa1c8" stroke-width="4"/>
+<text x="120" y="240" font-size="30" fill="#16233f" font-weight="bold">Trial audit</text>
+<g font-size="24" fill="#26365a">
+<rect x="120" y="265" width="36" height="36" rx="8" fill="#4f6fd6"/><path d="M128 283 l8 9 14 -16" stroke="#fff" stroke-width="5" fill="none"/><text x="180" y="293">Export a sample client</text>
+<rect x="120" y="320" width="36" height="36" rx="8" fill="#4f6fd6"/><path d="M128 338 l8 9 14 -16" stroke="#fff" stroke-width="5" fill="none"/><text x="180" y="348">Open it outside the app</text>
+<rect x="120" y="375" width="36" height="36" rx="8" fill="#4f6fd6"/><path d="M128 393 l8 9 14 -16" stroke="#fff" stroke-width="5" fill="none"/><text x="180" y="403">Confirm notes + evidence</text>
+<rect x="120" y="430" width="36" height="36" rx="8" fill="#4f6fd6"/><path d="M128 448 l8 9 14 -16" stroke="#fff" stroke-width="5" fill="none"/><text x="180" y="458">Grant, then revoke access</text>
+<rect x="120" y="485" width="36" height="36" rx="8" fill="#4f6fd6"/><path d="M128 503 l8 9 14 -16" stroke="#fff" stroke-width="5" fill="none"/><text x="180" y="513">Get offboarding in writing</text>
+<rect x="120" y="540" width="36" height="36" rx="8" fill="#4f6fd6"/><path d="M128 558 l8 9 14 -16" stroke="#fff" stroke-width="5" fill="none"/><text x="180" y="568">Check retention after exit</text>
+</g>
+<rect x="760" y="250" width="370" height="330" rx="20" fill="#ffffff" stroke="#8fa1c8" stroke-width="4"/>
+<rect x="900" y="300" width="150" height="230" rx="10" fill="#e9eefb" stroke="#8fa1c8" stroke-width="4"/>
+<circle cx="975" cy="330" r="12" fill="#4f6fd6"/>
+<rect x="930" y="430" width="90" height="70" rx="8" fill="#c8d4f0"/>
+<path d="M1090 400 h40 v30 h-40 z" fill="#f0b46a"/>
+<text x="905" y="620" font-size="24" fill="#16233f">Open door = a real exit</text>
+<text x="80" y="700" font-size="24" fill="#4a5a80">Portability is a buying criterion, not an afterthought.</text>
+</g></svg>

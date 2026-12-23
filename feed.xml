@@ -5,8 +5,24 @@
     <link>https://clickcoach.io/resources/</link>
     <description>Practical guides for professional coaches on client progress, accountability, practice management, and coaching software.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://clickcoach.io/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Client Onboarding Checklist for Coaches: Set Expectations in the First Session</title>
+      <link>https://clickcoach.io/resources/client-onboarding-checklist-for-coaches/</link>
+      <guid isPermaLink="true">https://clickcoach.io/resources/client-onboarding-checklist-for-coaches/</guid>
+      <description>A strong first session sets the whole engagement up to succeed. A coaching onboarding checklist for expectations, consent, and a visible first commitment.</description>
+      <dc:creator>Mitch Russo</dc:creator>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Session Notes That Drive Accountability: A Coaching Template</title>
+      <link>https://clickcoach.io/resources/session-notes-that-drive-coaching-accountability/</link>
+      <guid isPermaLink="true">https://clickcoach.io/resources/session-notes-that-drive-coaching-accountability/</guid>
+      <description>Session notes should turn each client meeting into a visible commitment. A template for capturing goals, agreed next steps, and progress the client can see.</description>
+      <dc:creator>Mitch Russo</dc:creator>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Choosing Coaching Software Without Lock-In: A Data Portability Checklist</title>
       <link>https://clickcoach.io/resources/choose-coaching-software-without-lock-in/</link>
@@ -190,22 +206,6 @@
       <description>A practical system for coaches to track inquiries, follow up fast, run better discovery calls and turn more coaching leads into signed, paying clients.</description>
       <dc:creator>Mitch Russo</dc:creator>
       <pubDate>Mon, 19 Oct 2026 12:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Best Client Coaching App for Coaches: Test It With a Real Client</title>
-      <link>https://clickcoach.io/resources/best-client-coaching-app/</link>
-      <guid isPermaLink="true">https://clickcoach.io/resources/best-client-coaching-app/</guid>
-      <description>Choose a client coaching app by testing whether it saves admin time and makes progress visible. Compare pricing, mobile tools, security, and switching needs.</description>
-      <dc:creator>Mitch Russo</dc:creator>
-      <pubDate>Wed, 14 Oct 2026 12:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Wellness Coaching Software: Progress and Privacy Before Features</title>
-      <link>https://clickcoach.io/resources/best-wellness-coaching-software/</link>
-      <guid isPermaLink="true">https://clickcoach.io/resources/best-wellness-coaching-software/</guid>
-      <description>Compare wellness coaching software by client progress, privacy, and admin time. Check BAA terms, reporting, integrations, and migration before you buy.</description>
-      <dc:creator>Mitch Russo</dc:creator>
-      <pubDate>Tue, 13 Oct 2026 12:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
